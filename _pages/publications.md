@@ -7,7 +7,7 @@ author_profile: true
 
 ## 2026
 **Readable but Not Controllable: Neuron-Level Evidence for Medical LLM Hallucination**
-COLM 2026 Workshop DAIH
+Conference on Language Modeling (COLM 2026)
 
 **iAgentBench: Benchmarking Sensemaking Capabilities of Information-Seeking Agents on High-Traffic Topics**
 Special Interest Group on Information Retrieval (SIGIR), 2026
