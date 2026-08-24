@@ -7,4 +7,4 @@ redirect_from:
   - /resume
 ---
 
-[Download my Resume (PDF)](/files/Roosta_Resume.pdf)
+[Download my Resume (PDF)](/files/Roosta_Resume_2026.pdf)
