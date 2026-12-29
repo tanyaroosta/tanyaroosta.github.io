@@ -7,6 +7,12 @@ author_profile: true
 
 ## 2026
 
+**[Rethinking Medical LLM Hallucinations: A System-Level Survey](https://doi.org/10.1016/j.ibmed.2026.100537)**  
+Intelligence-Based Medicine, Article 100537, November 2026
+
+**[From Sparse Visits to Continuous Molecular Trajectories with Flow Matching](https://doi.org/10.64898/2026.10.02.756304)**  
+bioRxiv preprint, October 2026
+
 **[Readable but Not Controllable: Neuron-Level Evidence for Medical LLM Hallucination](https://arxiv.org/abs/2607.00158)**  
 DAIH Workshop, Conference on Language Modeling (COLM 2026)
 
@@ -106,6 +112,10 @@ NeurIPS 2021 Efficient Natural Language and Speech Processing (ENLSP)
 Alvaro A. Cardenas, Tanya G. Roosta, Shankar Sastry  
 Ad Hoc Networks 7(8), 1434–1447, 2009
 
+**[Cyber Security Basic Defenses and Attack Trends](https://people.eecs.berkeley.edu/~sastry/pubs/Pdfs%20of%202008/CardenasCyber2008.pdf)**  
+Alvaro A. Cárdenas, Tanya Roosta, Gelareh Taban, Shankar Sastry  
+Book chapter in Homeland Security Technology Challenges, Artech House, 73–101, 2008
+
 **[An intrusion detection system for wireless process control systems](https://dblp.org/rec/conf/mass/RoostaNLV08)**  
 Tanya G. Roosta, Dennis K. Nilsson, Ulf Lindqvist, Alfonso Valdes  
 IEEE International Conference on Mobile Ad Hoc and Sensor Systems (MASS), 2008
@@ -138,6 +148,10 @@ ACM Conference on Wireless Network Security (WiSec), 2008
 Tanya Gazelle Roosta  
 Ph.D. dissertation, University of California, Berkeley; Technical Report UCB/EECS-2008-58, 2008
 
+**[Consideration of Security in Telehealth Wireless Sensor Network Monitoring Systems](https://people.eecs.berkeley.edu/~sastry/pubs/OldSastryALL/EklundConsideration2007.pdf)**  
+Jocelyn Adams, Tanya Roosta, J. Mikael Eklund, Ruzena Bajcsy, Shankar Sastry  
+Third IASTED International Conference on Telehealth, 2007
+
 **[Using Social Network Theory Towards Development of Wireless Ad Hoc Network Trust](https://dblp.org/rec/conf/aina/PaiRWS07)**  
 Sameer Pai, Tanya G. Roosta, Stephen B. Wicker, Shankar Sastry  
 IEEE International Conference on Advanced Information Networking and Applications Workshops (AINA Workshops), 2007
@@ -149,6 +163,14 @@ IEEE Global Telecommunications Conference (GLOBECOM), 2007
 **[Time Synchronization Attacks in Sensor Networks](https://dblp.org/rec/series/ais/RoostaMS07)**  
 Tanya G. Roosta, Michael Manzo, Shankar Sastry  
 Book chapter in Secure Localization and Time Synchronization for Wireless Sensor and Ad Hoc Networks, Springer, 325–345, 2007
+
+**Securing Flooding Time Synchronization Protocol in Sensor Networks**  
+Tanya Roosta, Shankar Sastry  
+First International Workshop on Embedded Systems Security, 2006; also cited as a UC Berkeley technical report, 2007
+
+**[Experiments in Instrumenting Wireless Sensor Networks for Real-Time Surveillance](https://people.eecs.berkeley.edu/~prabal/pubs/papers/icra06mttvideo.pdf)**  
+Phoebus Chen, Songhwai Oh, Michael Manzo, Bruno Sinopoli, Cory Sharp, Kamin Whitehouse, Gilman Tolle, Jaein Jeong, Prabal Dutta, Jonathan Hui, Shawn Schaffert, Sukun Kim, Jay Taneja, Bonnie Zhu, Tanya Roosta, Michael Howard, David Culler, Shankar Sastry  
+IEEE International Conference on Robotics and Automation (ICRA), 2006 (video and poster)
 
 **[Taxonomy of Security Attacks in Sensor Networks and Countermeasures](https://ptolemy.berkeley.edu/projects/truststc/pubs/231.html)**  
 Tanya Roosta, Shiuhpyng Shieh, Shankar Sastry  
@@ -165,6 +187,10 @@ IEEE International Conference on Mobile Ad Hoc and Sensor Systems (MASS), 2006
 **[Distributed Reputation System for Tracking Applications in Sensor Networks](https://dblp.org/rec/conf/mobiquitous/RoostaMS06)**  
 Tanya G. Roosta, Marci Meingast, Shankar Sastry  
 MobiQuitous / International Workshop on Advances in Sensor Networks (IWASN), 2006
+
+**[Probabilistic Geographic Routing Protocol for Ad Hoc and Sensor Networks](https://people.eecs.berkeley.edu/~sastry/pubs/Pdfs%20of%202006/RoostaProbabilistic2006.pdf)**  
+Tanya Roosta, Mike Menzo, Shankar Sastry  
+Wireless Networks and Emerging Technologies (WNET), 2005 ([proceedings](https://actapress.com/Abstract.aspx?paperId=20986))
 
 **[Time Synchronization Attacks in Sensor Networks](https://dblp.org/rec/conf/sasn/ManzoRS05)**  
 Michael Manzo, Tanya G. Roosta, Shankar Sastry  
