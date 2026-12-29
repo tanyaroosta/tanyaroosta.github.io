@@ -102,13 +102,70 @@ NeurIPS 2021 Efficient Natural Language and Speech Processing (ENLSP)
 
 ## Earlier Works
 
-**Rethinking security properties, threat models, and the design space in sensor networks: A case study in SCADA systems**  
-Alavaro Cardenas, T Roosta, S Sastry  
-Ad Hoc Networks 7 (8), 1434-1447, 2009
+**[Rethinking security properties, threat models, and the design space in sensor networks: A case study in SCADA systems](https://dblp.org/rec/journals/adhoc/CardenasRS09)**  
+Alvaro A. Cardenas, Tanya G. Roosta, Shankar Sastry  
+Ad Hoc Networks 7(8), 1434–1447, 2009
 
-**An intrusion detection system for wireless process control systems**  
-T Roosta, DK Nilsson, U Lindqvist, A Valdes  
-2008 5th IEEE international conference on mobile ad hoc and sensor systems, 2008
+**[An intrusion detection system for wireless process control systems](https://dblp.org/rec/conf/mass/RoostaNLV08)**  
+Tanya G. Roosta, Dennis K. Nilsson, Ulf Lindqvist, Alfonso Valdes  
+IEEE International Conference on Mobile Ad Hoc and Sensor Systems (MASS), 2008
 
-**Convergence analysis of reweighted sum-product algorithms**  
-TG Roosta, MJ Wainwright, Shankar S Sastry
+**[Convergence Analysis of Reweighted Sum-Product Algorithms](https://dblp.org/rec/journals/tsp/RoostaWS08)**  
+Tanya G. Roosta, Martin J. Wainwright, Shankar S. Sastry  
+IEEE Transactions on Signal Processing 56(9), 4293–4305, 2008; earlier conference version: [ICASSP 2007](https://dblp.org/rec/conf/icassp/RoostaWS07)
+
+**[Transactional Confidentiality in Sensor Networks](https://dblp.org/rec/journals/ieeesp/PaiBWMRSM08)**  
+Sameer Pai, Sergio A. Bermudez, Stephen B. Wicker, Marci Meingast, Tanya G. Roosta, Shankar Sastry, Deirdre K. Mulligan  
+IEEE Security & Privacy 6(4), 28–35, 2008
+
+**[A Testbed for Secure and Robust SCADA Systems](https://dblp.org/rec/journals/sigbed/GianiKRSSW08)**  
+Annarita Giani, Gabor Karsai, Tanya G. Roosta, Aakash Shah, Bruno Sinopoli, Jon Wiley  
+ACM SIGBED Review 5(2), 2008
+
+**[Integrity Checker for Wireless Sensor Networks in Health Care Applications](https://dblp.org/rec/conf/ph/GianiRS08)**  
+Annarita Giani, Tanya G. Roosta, Shankar Sastry  
+International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth), 2008
+
+**[Testbed Implementation of a Secure Flooding Time Synchronization Protocol](https://dblp.org/rec/conf/wcnc/RoostaLTS08)**  
+Tanya G. Roosta, Wei-Chieh Liao, Wei-Chung Teng, Shankar Sastry  
+IEEE Wireless Communications and Networking Conference (WCNC), 2008
+
+**[Key Management and Secure Software Updates in Wireless Process Control Environments](https://dblp.org/rec/conf/wisec/NilssonRLV08)**  
+Dennis K. Nilsson, Tanya G. Roosta, Ulf Lindqvist, Alfonso Valdes  
+ACM Conference on Wireless Network Security (WiSec), 2008
+
+**[Attacks and Defenses of Ubiquitous Sensor Networks](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-58.html)**  
+Tanya Gazelle Roosta  
+Ph.D. dissertation, University of California, Berkeley; Technical Report UCB/EECS-2008-58, 2008
+
+**[Using Social Network Theory Towards Development of Wireless Ad Hoc Network Trust](https://dblp.org/rec/conf/aina/PaiRWS07)**  
+Sameer Pai, Tanya G. Roosta, Stephen B. Wicker, Shankar Sastry  
+IEEE International Conference on Advanced Information Networking and Applications Workshops (AINA Workshops), 2007
+
+**[Inherent Security of Routing Protocols in Ad-Hoc and Sensor Networks](https://dblp.org/rec/conf/globecom/RoostaPCSW07)**  
+Tanya G. Roosta, Sameer Pai, Phoebus Chen, Shankar Sastry, Stephen B. Wicker  
+IEEE Global Telecommunications Conference (GLOBECOM), 2007
+
+**[Time Synchronization Attacks in Sensor Networks](https://dblp.org/rec/series/ais/RoostaMS07)**  
+Tanya G. Roosta, Michael Manzo, Shankar Sastry  
+Book chapter in Secure Localization and Time Synchronization for Wireless Sensor and Ad Hoc Networks, Springer, 325–345, 2007
+
+**[Taxonomy of Security Attacks in Sensor Networks and Countermeasures](https://ptolemy.berkeley.edu/projects/truststc/pubs/231.html)**  
+Tanya Roosta, Shiuhpyng Shieh, Shankar Sastry  
+First IEEE International Conference on System Integration and Reliability Improvements, 2006
+
+**[Security and Privacy Issues with Health Care Information Technology](https://dblp.org/rec/conf/embc/MeingastRS06)**  
+Marci Meingast, Tanya G. Roosta, Shankar Sastry  
+IEEE Engineering in Medicine and Biology Conference (EMBC), 2006
+
+**[Robust Estimation and Detection in Ad Hoc and Sensor Networks](https://dblp.org/rec/conf/mass/RoostaMG06)**  
+Tanya G. Roosta, Shridhar M. Mishra, Ali Ghazizadeh  
+IEEE International Conference on Mobile Ad Hoc and Sensor Systems (MASS), 2006
+
+**[Distributed Reputation System for Tracking Applications in Sensor Networks](https://dblp.org/rec/conf/mobiquitous/RoostaMS06)**  
+Tanya G. Roosta, Marci Meingast, Shankar Sastry  
+MobiQuitous / International Workshop on Advances in Sensor Networks (IWASN), 2006
+
+**[Time Synchronization Attacks in Sensor Networks](https://dblp.org/rec/conf/sasn/ManzoRS05)**  
+Michael Manzo, Tanya G. Roosta, Shankar Sastry  
+ACM Workshop on Security of Ad Hoc and Sensor Networks (SASN), 2005
