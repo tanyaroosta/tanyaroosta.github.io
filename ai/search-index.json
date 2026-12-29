@@ -1,0 +1,446 @@
+[
+  {
+    "title": "How LLM inference actually works: from prefill to decoding",
+    "description": "Understand prefill, autoregressive decoding, KV caches, batching, and the compute-versus-memory trade-off.",
+    "url": "/ai/article-llm-inference.html",
+    "topic": "LLM Architecture & Efficiency"
+  },
+  {
+    "title": "MHA vs. GQA vs. MQA: understanding attention efficiency",
+    "description": "Compare query and key-value head geometry, cache memory, training implications, and inference trade-offs.",
+    "url": "/ai/article-attention-mha-gqa-mqa.html",
+    "topic": "LLM Architecture & Efficiency"
+  },
+  {
+    "title": "Speculative decoding: where does the speedup come from?",
+    "description": "Derive rejection sampling, expected progress per target pass, and when a draft model actually pays off.",
+    "url": "/ai/article-speculative-decoding.html",
+    "topic": "LLM Architecture & Efficiency"
+  },
+  {
+    "title": "How to calculate GPU memory requirements for LLMs",
+    "description": "Estimate weights, KV cache, transient memory, precision, concurrency, and sharding without confusing sizing with speed.",
+    "url": "/ai/article-gpu-memory.html",
+    "topic": "LLM Architecture & Efficiency"
+  },
+  {
+    "title": "How modern AI agents plan, reason and use tools",
+    "description": "Understand the agent loop, state, tool schemas, planning, reliable termination, and permission boundaries.",
+    "url": "/ai/article-agent-loop.html",
+    "topic": "Agentic AI"
+  },
+  {
+    "title": "Evaluating AI agents: pass@k, pass^k and beyond",
+    "description": "Measure success across runs, reliability on long trajectories, state validity, and operational costs.",
+    "url": "/ai/article-agent-evaluation.html",
+    "topic": "AI Evaluation & Trust"
+  },
+  {
+    "title": "Why LLM-as-a-judge is not enough",
+    "description": "Design evaluation with deterministic checks, evidence attribution, calibrated model judges, and human review.",
+    "url": "/ai/article-llm-judge.html",
+    "topic": "AI Evaluation & Trust"
+  },
+  {
+    "title": "From notebook to production: designing reliable AI systems",
+    "description": "A practical architecture for delivery, evaluation gates, observability, safety, and reliable releases.",
+    "url": "/ai/article-notebook-to-production.html",
+    "topic": "Production AI Systems"
+  },
+  {
+    "title": "RAG vs. agentic RAG: when to use each",
+    "description": "Compare predictable retrieval pipelines with iterative, tool-mediated evidence gathering, and evaluate both.",
+    "url": "/ai/article-rag-agentic-rag.html",
+    "topic": "Production AI Systems"
+  },
+  {
+    "title": "Transformers vs. state space models vs. hybrid architectures",
+    "description": "Understand attention, recurrent state, selective state spaces, hybrid trade-offs, and why complexity is not performance.",
+    "url": "/ai/article-transformer-ssm-hybrid.html",
+    "topic": "LLM Architecture & Efficiency"
+  },
+  {
+    "title": "Why medical LLM hallucinations require a system-level approach",
+    "description": "Separate detection, mitigation, and downstream clinical risk using public research and a layered evaluation framework.",
+    "url": "/ai/article-medical-hallucinations.html",
+    "topic": "AI Evaluation & Trust"
+  },
+  {
+    "title": "How to choose the right model and hardware for production AI",
+    "description": "Choose a model and accelerator using measurable task quality, workloads, memory capacity, serving performance and operating costs.",
+    "url": "/ai/article-model-hardware-selection.html",
+    "topic": "Production AI Systems"
+  },
+  {
+    "title": "Flow matching, diffusion and generative modeling",
+    "description": "Connect continuous probability flows, velocity learning, diffusion, and practical modeling choices.",
+    "url": "/ai/article-flow-matching.html",
+    "topic": "Generative Models"
+  },
+  {
+    "title": "Multi-head, grouped-query and multi-query attention",
+    "description": "MHA assigns distinct key and value heads to each query head; GQA shares KV heads across query groups, while MQA shares one pair. Query-head count and KV-head count are separate. For a uniform decoder, cache bytes scale linearly with KV-head count.",
+    "url": "/ai/field-guide.html#llm-architecture-1",
+    "topic": "LLM Architectures"
+  },
+  {
+    "title": "Sparse and linear attention",
+    "description": "Sparse attention explicitly restricts query-key interactions, often to windows, global tokens, or selected blocks. Linear attention changes the attention computation through a kernelized or associative representation to avoid forming dense scores. They are different approaches; neither is guaranteed to preserve dense softmax attention quality.",
+    "url": "/ai/field-guide.html#llm-architecture-2",
+    "topic": "LLM Architectures"
+  },
+  {
+    "title": "Mixture of experts",
+    "description": "An MoE layer routes each token to a subset of expert feed-forward networks. Active computation can be much lower than total parameter count, yet all resident experts or expert shards consume memory. Routing balance, capacity, communication and token dispatch determine efficiency.",
+    "url": "/ai/field-guide.html#llm-architecture-3",
+    "topic": "LLM Architectures"
+  },
+  {
+    "title": "State space models and hybrids",
+    "description": "A state space layer updates a compressed recurrent state. Selective state spaces use input-dependent parameters, while hybrid models combine recurrence with attention for more explicit history access. Benchmark the actual quality and kernels, not asymptotic complexity alone.",
+    "url": "/ai/field-guide.html#llm-architecture-4",
+    "topic": "LLM Architectures"
+  },
+  {
+    "title": "Position encoding and long context",
+    "description": "Rotary position embeddings encode relative position relationships through rotations. Extending the context also requires attention/cache capacity and evaluation at target lengths; changing positional scaling alone does not guarantee reliable long-range reasoning.",
+    "url": "/ai/field-guide.html#llm-architecture-5",
+    "topic": "LLM Architectures"
+  },
+  {
+    "title": "Prefill, decode and KV cache",
+    "description": "Prefill processes a known prompt in parallel. Decode generates tokens sequentially while reusing cached keys and values. Context and concurrent requests increase cache storage; measure TTFT, time per output token, throughput and p95 latency.",
+    "url": "/ai/field-guide.html#efficiency-1",
+    "topic": "Efficient Training & Inference"
+  },
+  {
+    "title": "Speculative decoding",
+    "description": "A lightweight proposal mechanism proposes a token block, which the target verifies in parallel. Exact stochastic acceptance uses a correction distribution. Speed depends on accepted prefix length and relative draft/verify costs.",
+    "url": "/ai/field-guide.html#efficiency-2",
+    "topic": "Efficient Training & Inference"
+  },
+  {
+    "title": "Quantization",
+    "description": "Lower-precision representations reduce storage and can improve memory traffic. PTQ calibrates a trained model, whereas quantization-aware training exposes the model to quantization effects during training. Check scales, metadata, kernels and quality on task slices; weight quantization does not automatically quantize KV cache.",
+    "url": "/ai/field-guide.html#efficiency-3",
+    "topic": "Efficient Training & Inference"
+  },
+  {
+    "title": "Continuous batching and paged cache",
+    "description": "Continuous batching schedules new and existing sequences at generation boundaries, while paged allocation manages noncontiguous cache blocks. Together these help concurrency; queueing, prefill/decode interference and memory limits still require load tests.",
+    "url": "/ai/field-guide.html#efficiency-4",
+    "topic": "Efficient Training & Inference"
+  },
+  {
+    "title": "Tensor, pipeline and data parallelism",
+    "description": "Tensor parallelism partitions operations within a layer and communicates partial results; pipeline parallelism partitions layers across stages; data parallel replicas process independent batches, synchronizing gradients during training. Serving replicas do not share a single model memory allocation.",
+    "url": "/ai/field-guide.html#efficiency-5",
+    "topic": "Efficient Training & Inference"
+  },
+  {
+    "title": "Agent loop and planning",
+    "description": "An agent observes state, chooses a next action, validates it, executes and updates state. Planning can guide multiple steps, but success must be checked against the actual task state. A budget and terminal states matter.",
+    "url": "/ai/field-guide.html#agents-1",
+    "topic": "Agentic AI"
+  },
+  {
+    "title": "Tool calling and structured outputs",
+    "description": "Tool schemas describe action names and arguments; application-level validation controls permissions and side effects. A tool result is data, not authority. Use idempotency, deadlines, and explicit handling of invalid arguments.",
+    "url": "/ai/field-guide.html#agents-2",
+    "topic": "Agentic AI"
+  },
+  {
+    "title": "Memory management",
+    "description": "Separate short-lived task state, retrieved reference data and durable user memory. Store compact state with references to larger artifacts; retrieve selectively. Respect access permissions, consent, freshness and deletion controls.",
+    "url": "/ai/field-guide.html#agents-3",
+    "topic": "Agentic AI"
+  },
+  {
+    "title": "Multi-agent architectures",
+    "description": "Separate agents can specialize in retrieval, planning, verification, or parallel subtasks. A coordinator owns the task state and resolves conflicts. Additional agents can increase cost, coordination failures and latency; compare against a single orchestrated agent.",
+    "url": "/ai/field-guide.html#agents-4",
+    "topic": "Agentic AI"
+  },
+  {
+    "title": "Agentic information retrieval",
+    "description": "An adaptive information-seeking agent can refine queries, select tools and inspect intermediate evidence. Limit search steps, preserve source citations and assess whether extra retrieval improves outcomes.",
+    "url": "/ai/field-guide.html#agents-5",
+    "topic": "Agentic AI"
+  },
+  {
+    "title": "LLM-as-a-judge",
+    "description": "A model judge can scale nuanced rubric evaluation but is sensitive to model, prompts, order and verbosity. Calibrate against human labels and use deterministic tests when the underlying facts can be checked directly.",
+    "url": "/ai/field-guide.html#evaluation-1",
+    "topic": "AI Evaluation & Trust"
+  },
+  {
+    "title": "Pass@k and pass^k",
+    "description": "Pass@k estimates whether at least one of k trials succeeds; pass^k asks whether all trials succeed. Under independence they equal 1−(1−p)^k and p^k. Use task-level empirical estimates and report uncertainty.",
+    "url": "/ai/field-guide.html#evaluation-2",
+    "topic": "AI Evaluation & Trust"
+  },
+  {
+    "title": "Hallucinations and claim-level groundedness",
+    "description": "Evaluate the support for individual verifiable claims, contradictions and evidence coverage separately from fluency. A detection signal is not proof that an intervention will prevent the underlying error.",
+    "url": "/ai/field-guide.html#evaluation-3",
+    "topic": "AI Evaluation & Trust"
+  },
+  {
+    "title": "Long-horizon agent evaluation",
+    "description": "Validate end state, tool correctness, recovery, step count, costs and policy constraints. Use repeatable tasks, trace replay where appropriate, and stress tests for different environment states and ambiguous requests.",
+    "url": "/ai/field-guide.html#evaluation-4",
+    "topic": "AI Evaluation & Trust"
+  },
+  {
+    "title": "Data contamination and drift",
+    "description": "Keep test examples separate from training and prompt development. Use time-aware holdouts, de-duplicate data, pin versions and monitor changes in inputs, retrieval sources and labels. A growing score after benchmark exposure is not necessarily generalization.",
+    "url": "/ai/field-guide.html#evaluation-5",
+    "topic": "AI Evaluation & Trust"
+  },
+  {
+    "title": "RAG architecture and data pipelines",
+    "description": "Design document ingest, chunking, metadata, indexing, permissions and refresh policy. Evaluate retrieval separately from generation, and preserve evidence provenance through the final answer.",
+    "url": "/ai/field-guide.html#production-1",
+    "topic": "Production AI Engineering"
+  },
+  {
+    "title": "Serving and workload routing",
+    "description": "Define service-level objectives, batch shape and queue limits. Choose a model and runtime that meet quality and latency constraints at the target concurrency; route simpler tasks to appropriate smaller models when validated.",
+    "url": "/ai/field-guide.html#production-2",
+    "topic": "Production AI Engineering"
+  },
+  {
+    "title": "Reliability and fault tolerance",
+    "description": "Use timeouts, bounded retries with jitter, circuit breakers, backpressure and idempotency. For tool actions, confirm persisted state rather than trusting a success message. Test rollback and failure isolation.",
+    "url": "/ai/field-guide.html#production-3",
+    "topic": "Production AI Engineering"
+  },
+  {
+    "title": "Monitoring and observability",
+    "description": "Record request traces, model/config versions, latency percentiles, token counts, error types, cache and retrieval signals. Redact sensitive content and set data retention. Measure quality on sampled outputs and independent holdouts.",
+    "url": "/ai/field-guide.html#production-4",
+    "topic": "Production AI Engineering"
+  },
+  {
+    "title": "Cost and latency optimization",
+    "description": "Optimize cost per successful request at specified quality and SLO, not raw token throughput. Consider service utilization, caching, queueing, precision and workload routing. Preserve enough capacity for spikes and rolling releases.",
+    "url": "/ai/field-guide.html#production-5",
+    "topic": "Production AI Engineering"
+  },
+  {
+    "title": "Variational autoencoders",
+    "description": "A VAE learns a probabilistic encoder and decoder using a reconstruction objective and a KL regularizer, commonly expressed as an evidence lower bound. Sampling begins from the chosen latent prior. Quality depends on architecture, latent capacity and training objective.",
+    "url": "/ai/field-guide.html#generative-1",
+    "topic": "Generative Models"
+  },
+  {
+    "title": "Diffusion models",
+    "description": "Diffusion progressively corrupts data with noise and learns a reverse denoising or score-related process. Inference uses multiple steps, often in a latent space. Evaluate fidelity, diversity and conditioning at a fixed compute budget.",
+    "url": "/ai/field-guide.html#generative-2",
+    "topic": "Generative Models"
+  },
+  {
+    "title": "Flow matching",
+    "description": "Flow matching learns a time-dependent vector field that transports a simple distribution to data. Training may use a conditional interpolation objective; generation integrates an ODE. Numerical solver choice changes the cost-quality trade-off.",
+    "url": "/ai/field-guide.html#generative-3",
+    "topic": "Generative Models"
+  },
+  {
+    "title": "Diffusion transformers",
+    "description": "DiT uses a transformer backbone for time-conditioned denoising in latent space. This is an architectural choice for a diffusion model, not a replacement for the diffusion training objective.",
+    "url": "/ai/field-guide.html#generative-4",
+    "topic": "Generative Models"
+  },
+  {
+    "title": "LLM memory and serving capacity",
+    "description": "Estimate weight memory, per-sequence KV cache, concurrency and headroom. No external libraries or model downloads.",
+    "url": "/ai/labs.html#inference-memory",
+    "topic": "Notebook"
+  },
+  {
+    "title": "Multi-head, grouped-query and multi-query attention",
+    "description": "Build tiny causal attention with explicit shared key/value heads; use standard Python only.",
+    "url": "/ai/labs.html#attention-heads",
+    "topic": "Notebook"
+  },
+  {
+    "title": "Speculative decoding and exact sampling",
+    "description": "Explore expected accepted-prefix progress and demonstrate categorical rejection correction.",
+    "url": "/ai/labs.html#speculative-decoding",
+    "topic": "Notebook"
+  },
+  {
+    "title": "A controlled agent execution loop",
+    "description": "Build a deterministic tool-running state machine with validation, budgets and trace logging.",
+    "url": "/ai/labs.html#agent-loop",
+    "topic": "Notebook"
+  },
+  {
+    "title": "Agent reliability: pass@k and pass^k",
+    "description": "Calculate empirical task-level estimates and compare an idealized independent-step model.",
+    "url": "/ai/labs.html#agent-evaluation",
+    "topic": "Notebook"
+  },
+  {
+    "title": "Retrieval and evidence evaluation",
+    "description": "Test a transparent toy retrieval system using a synthetic corpus, then check literal claim support.",
+    "url": "/ai/labs.html#retrieval-evaluation",
+    "topic": "Notebook"
+  },
+  {
+    "title": "Production AI telemetry and release gates",
+    "description": "Generate synthetic request traces, compute percentiles, and evaluate quality/cost/SLO thresholds.",
+    "url": "/ai/labs.html#production-monitoring",
+    "topic": "Notebook"
+  },
+  {
+    "title": "Production AI readiness checklist",
+    "description": "A release-gate checklist covering quality, reliability, security, capacity and operations.",
+    "url": "/ai/resources.html#production-readiness",
+    "topic": "Engineering resource"
+  },
+  {
+    "title": "RAG system design and evaluation checklist",
+    "description": "A component-level diagnostic guide for retrieval, evidence and generated answers.",
+    "url": "/ai/resources.html#rag-evaluation",
+    "topic": "Engineering resource"
+  },
+  {
+    "title": "Agentic AI evaluation framework",
+    "description": "A repeatable outcome, trajectory, policy and efficiency scorecard.",
+    "url": "/ai/resources.html#agent-evaluation",
+    "topic": "Engineering resource"
+  },
+  {
+    "title": "Model and hardware selection rubric",
+    "description": "A decision framework for capability, resource feasibility, and cost at target service levels.",
+    "url": "/ai/resources.html#model-selection",
+    "topic": "Engineering resource"
+  },
+  {
+    "title": "LLM architecture comparison guide",
+    "description": "A reference checklist for attention, MoE, SSM, and deployment trade-offs.",
+    "url": "/ai/resources.html#llm-architecture",
+    "topic": "Engineering resource"
+  },
+  {
+    "title": "GPU sizing and inference benchmark worksheet",
+    "description": "A practical worksheet for weights, KV cache, per-device overhead and measured inference capacity.",
+    "url": "/ai/resources.html#inference-sizing",
+    "topic": "Engineering resource"
+  },
+  {
+    "title": "GPU memory estimator",
+    "description": "Model weights, KV cache, workspace and devices.",
+    "url": "/ai/tools.html#gpu-memory",
+    "topic": "Interactive tool"
+  },
+  {
+    "title": "Attention visualizer",
+    "description": "MHA, GQA, MQA and causal sliding-window masks.",
+    "url": "/ai/tools.html#attention",
+    "topic": "Interactive tool"
+  },
+  {
+    "title": "Agent reliability calculator",
+    "description": "Independent chain success, pass@k, pass^k.",
+    "url": "/ai/tools.html#reliability",
+    "topic": "Interactive tool"
+  },
+  {
+    "title": "Serving cost calculator",
+    "description": "Token-priced API versus self-hosted compute cost.",
+    "url": "/ai/tools.html#cost",
+    "topic": "Interactive tool"
+  },
+  {
+    "title": "ClaimVer: Explainable Claim-Level Verification and Evidence Attribution of Text Through Knowledge Graphs",
+    "description": "How can a system make factual verification explainable at the claim level rather than scoring a whole answer as one unit?",
+    "url": "/ai/research-claimver.html",
+    "topic": "Research"
+  },
+  {
+    "title": "AuditLLM: A Tool for Auditing Large Language Models Using Multiprobe Approach",
+    "description": "A model can answer one wording correctly but give inconsistent answers to equivalent variations. How can practitioners detect these inconsistencies systematically?",
+    "url": "/ai/research-auditllm.html",
+    "topic": "Research"
+  },
+  {
+    "title": "iAgentBench: Benchmarking Sensemaking Capabilities of Information-Seeking Agents on High-Traffic Topics",
+    "description": "Search-enabled agents increasingly combine sources. Single-passage QA tasks may not measure the ability to synthesize and reconcile information.",
+    "url": "/ai/research-iagentbench.html",
+    "topic": "Research"
+  },
+  {
+    "title": "Readable but Not Controllable: Neuron-Level Evidence for Medical LLM Hallucination",
+    "description": "A representation can predict hallucination, but can intervening on the relevant neurons actually change the model's behavior?",
+    "url": "/ai/research-readable-not-controllable.html",
+    "topic": "Research"
+  },
+  {
+    "title": "Rethinking Medical LLM Hallucinations: A System-Level Survey",
+    "description": "Factual errors in clinical workflows can arise across multiple stages and have different downstream effects. How should evaluation reflect that?",
+    "url": "/ai/research-medical-survey.html",
+    "topic": "Research"
+  },
+  {
+    "title": "From Sparse Visits to Continuous Molecular Trajectories with Flow Matching",
+    "description": "Sparse longitudinal samples make it difficult to compare progression rates and estimate continuous molecular change between clinical visits.",
+    "url": "/ai/research-cohortfm.html",
+    "topic": "Research"
+  },
+  {
+    "title": "FedReFT: Federated Representation Fine-Tuning with All-But-Me Aggregation",
+    "description": "Federated learning brings together distributed client updates while keeping much local data at the client. The challenge is efficient adaptation under heterogeneous clients.",
+    "url": "/ai/research-fedreft.html",
+    "topic": "Research"
+  },
+  {
+    "title": "Articles",
+    "description": "Technical deep dives",
+    "url": "/ai/articles.html",
+    "topic": "Section"
+  },
+  {
+    "title": "Field Guide",
+    "description": "Concept reference",
+    "url": "/ai/field-guide.html",
+    "topic": "Section"
+  },
+  {
+    "title": "Hands-on labs",
+    "description": "Python notebook collection",
+    "url": "/ai/labs.html",
+    "topic": "Section"
+  },
+  {
+    "title": "Resources",
+    "description": "Engineering checklists",
+    "url": "/ai/resources.html",
+    "topic": "Section"
+  },
+  {
+    "title": "Interactive tools",
+    "description": "Calculators and visualizers",
+    "url": "/ai/tools.html",
+    "topic": "Section"
+  },
+  {
+    "title": "Research",
+    "description": "Research highlights and publications",
+    "url": "/ai/research.html",
+    "topic": "Section"
+  },
+  {
+    "title": "Teaching & talks",
+    "description": "Berkeley and public presentations",
+    "url": "/ai/teaching.html",
+    "topic": "Section"
+  },
+  {
+    "title": "About",
+    "description": "Background, CV, contact and links",
+    "url": "/ai/about.html",
+    "topic": "Section"
+  }
+]
