@@ -17,3 +17,71 @@ document.querySelectorAll("[data-linkedin-copy]").forEach(b=>b.addEventListener(
   target.searchParams.set("utm_campaign","ai_systems");
   try {await navigator.clipboard.writeText(target.href);b.textContent="LinkedIn link copied";setTimeout(()=>b.textContent="Copy LinkedIn link",1800)}catch(_){b.textContent=target.href}
 }));
+
+// Newsletter signup: a standard HTML POST to Buttondown; no subscriber
+// address is sent to Analytics or stored by this static website.
+(() => {
+  const path = location.pathname;
+  const footer = document.querySelector('.footer');
+  const publicURL = 'https://buttondown.com/tanyaroosta';
+  if (footer) {
+    const links = footer.querySelector('div:nth-child(2)');
+    if (links) {
+      const a = document.createElement('a');
+      a.href = publicURL;
+      a.textContent = 'Newsletter';
+      links.append(a);
+    }
+  }
+  const home = path === '/' || path === '/index.html';
+  const article = /^\/ai\/(article-|research-)[^/]+\.html$/.test(path);
+  if (!home && !article) return;
+  const block = document.createElement('section');
+  block.className = 'tr-newsletter';
+  block.id = 'newsletter';
+  block.setAttribute('aria-labelledby','newsletter-title');
+  block.innerHTML = `
+    <div class="tr-newsletter-copy">
+      <h2 id="newsletter-title">Get new AI Systems articles in your inbox</h2>
+      <p>Technical deep dives, hands-on notebooks, and practical engineering tools from Tanya Roosta.</p>
+    </div>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/tanyaroosta" method="post" class="tr-newsletter-form">
+      <label for="newsletter-email">Email address</label>
+      <div class="tr-newsletter-fields">
+        <input type="email" name="email" id="newsletter-email" placeholder="you@example.com" autocomplete="email" required>
+        <button class="button" type="submit">Subscribe</button>
+      </div>
+      <input type="hidden" name="embed" value="1">
+      <p class="fine">Confirm by email. Unsubscribe any time. <a href="/ai/privacy.html">Privacy &amp; analytics</a> · <a href="${publicURL}">Newsletter archive</a></p>
+    </form>`;
+  if (home) {
+    const existing = [...document.querySelectorAll('main .callout')].find(el => el.querySelector('h2')?.textContent.includes('Follow new technical articles'));
+    if (existing) {
+      const oldp = existing.querySelector('p');
+      if (oldp) {
+        const note = oldp.cloneNode(true);
+        note.className = 'fine tr-newsletter-alternatives';
+        note.innerHTML = 'Prefer a feed? <a href="/ai/feed.xml">RSS</a> · <a href="https://linkedin.com/in/tanyaroosta/">LinkedIn</a>';
+        block.append(note);
+      }
+      existing.replaceWith(block);
+    } else document.querySelector('main')?.append(block);
+  } else {
+    const content = document.querySelector('main article.prose');
+    if (content) {
+      const wrapper = document.createElement('div');
+      wrapper.className = 'container tr-newsletter-wrap';
+      wrapper.append(block);
+      content.after(wrapper);
+    } else document.querySelector('main')?.append(block);
+  }
+})();
+
+// Consent handling is shared with the original academic pages.
+(() => {
+  if (document.querySelector('script[src="/ai/analytics.js"]')) return;
+  const script = document.createElement('script');
+  script.src = '/ai/analytics.js';
+  script.defer = true;
+  document.head.append(script);
+})();

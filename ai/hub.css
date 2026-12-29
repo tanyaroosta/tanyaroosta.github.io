@@ -4,3 +4,17 @@
 @media(max-width:1000px){.header-inner{padding:12px 20px;gap:10px}.header nav{gap:11px}.header nav a{font-size:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-grid{grid-template-columns:1.35fr 1fr;gap:28px}}@media(max-width:760px){.header nav{display:none;position:absolute;top:62px;left:0;right:0;padding:18px;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.header nav.open{display:flex}.header nav a{font-size:15px;padding:5px}.menu{display:inline-grid}.header-inner{padding:10px 16px}.container{padding-left:20px;padding-right:20px}.hero{padding:52px 0 40px}.hero-grid,.profile{grid-template-columns:1fr}.hero h1{letter-spacing:-1.5px}.hero p{font-size:17px}.grid,.grid.two{grid-template-columns:1fr}.page-head{padding-top:40px}.section{padding-top:35px}.fields{grid-template-columns:1fr}.section-head{display:block}.prose{padding-left:20px;padding-right:20px}.footer{padding:24px 20px}.bar-row{grid-template-columns:65px 1fr 75px}.header .brand{font-size:16px}.hero-aside{padding:18px}.mapping>span{font-size:9px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 :root[data-theme=dark] .button:not(.secondary),:root[data-theme=dark] .filter[aria-pressed=true]{background:#b0f3ec;color:#112930}
 :root[data-theme=dark] .hero .button.secondary{color:#ecf9f9}
+
+/* Newsletter signup */
+.tr-newsletter{border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);border-radius:var(--radius);padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 30px;align-items:center}
+.tr-newsletter h2{font-size:25px;line-height:1.25;letter-spacing:-.55px;margin:0 0 8px}
+.tr-newsletter p{margin:0;color:var(--muted)}
+.tr-newsletter-form{margin:0;min-width:0}
+.tr-newsletter-form label{display:block;font-size:14px;font-weight:650;margin-bottom:6px}
+.tr-newsletter-fields{display:flex;gap:9px}
+.tr-newsletter-fields input{min-width:0;flex:1;padding:11px 12px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:9px}
+.tr-newsletter-fields button{white-space:nowrap}
+.tr-newsletter-form .fine{margin-top:8px;line-height:1.5}
+.tr-newsletter-alternatives{grid-column:1/-1}
+.tr-newsletter-wrap{max-width:940px;margin-top:0;margin-bottom:30px}
+@media(max-width:760px){.tr-newsletter{grid-template-columns:1fr;padding:22px;gap:14px}.tr-newsletter h2{font-size:22px}.tr-newsletter-fields{flex-wrap:wrap}.tr-newsletter-fields input{flex-basis:175px}.tr-newsletter-fields button{flex:1}}
