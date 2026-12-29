@@ -1,11 +1,16 @@
 # main links
 main:
+  - title: "Articles"
+    url: /ai/articles.html
+  - title: "AI Field Guide"
+    url: /ai/field-guide.html
+  - title: "Labs & Tools"
+    url: /ai/labs.html
   - title: "Publications"
     url: /publications/
   - title: "Talks"
-    url: /talks/    
+    url: /talks/
   - title: "Teaching"
-    url: https://www.ischool.berkeley.edu/people/tanya-roosta    
+    url: /ai/teaching.html
   - title: "CV"
     url: /files/Roosta_Resume.pdf
-    
